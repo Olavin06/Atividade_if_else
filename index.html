@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <div class="container-campos">
+            <h1>Elegibilidade para Aposentadori</h1>
+
+            <div class="container-form">
+                <label>Idade</label>
+                <input type="text" id="idade">
+                
+                <label>Contribuição</label>
+                <input type="text" id="contrib">
+
+                <button onclick="clicou()">Calcular</button>
+            </div>
+        </div>
+
+    <!-- ---------------------------------------------------------------- -->
+
+        <div class="container-campos">
+            <h1>Verificação de Usuário e Senha</h1>
+
+            <div class="container-form">
+                <label>Usuário:</label>
+                <input type="text" id="usuario">
+                
+                <label>Senha:</label>
+                <input type="password" id="senha">
+                <p id="mensage" style="color: red;"></p>
+
+                <button onclick="verificar()">Calcular</button>
+            </div>
+        </div>
+
+
+    <!-- ---------------------------------------------------------------- -->
+
+        <div class="container-campos">
+            <h1>Calculadora de IMC</h1>
+
+            <div class="container-form">
+                <label>Altura:</label>
+                <input type="text" id="altura">
+
+                <label>Peso:</label>
+                <input type="text" id="peso">
+
+                <button onclick="calcular()">Calcular</button>
+            </div>
+        </div>
+    </div>   
+
+<script src="script.js"></script>
+</body>
+</html>
